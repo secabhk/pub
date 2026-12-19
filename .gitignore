@@ -1,0 +1,10 @@
+
+# Python virtual environment
+.venv/
+
+# Generated website
+site/
+
+# Python cache
+__pycache__/
+*.pyc
